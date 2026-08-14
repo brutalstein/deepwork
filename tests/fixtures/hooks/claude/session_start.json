@@ -1,0 +1,7 @@
+{
+  "hook_event_name": "SessionStart",
+  "session_id": "claude-session",
+  "cwd": ".",
+  "source": "startup",
+  "transcript_path": "transcript.jsonl"
+}

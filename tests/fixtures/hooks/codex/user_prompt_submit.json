@@ -1,0 +1,6 @@
+{
+  "hook_event_name": "UserPromptSubmit",
+  "session_id": "codex-session",
+  "cwd": ".",
+  "prompt": "Add a current API integration"
+}

@@ -1,0 +1,6 @@
+include LICENSE README.md CHANGELOG.md SECURITY.md CONTRIBUTING.md CODE_OF_CONDUCT.md
+recursive-include assets *.svg
+recursive-include docs *.md
+recursive-include plugins *.json *.md
+recursive-include evals *.json *.md *.py
+recursive-include scripts *.py

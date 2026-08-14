@@ -1,0 +1,20 @@
+{
+  "description": "DeepWork lifecycle enforcement hooks",
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "python -m deepwork.hook --host claude"}]}
+    ],
+    "UserPromptSubmit": [
+      {"hooks": [{"type": "command", "command": "python -m deepwork.hook --host claude"}]}
+    ],
+    "PreToolUse": [
+      {"hooks": [{"type": "command", "command": "python -m deepwork.hook --host claude"}]}
+    ],
+    "PostToolUse": [
+      {"hooks": [{"type": "command", "command": "python -m deepwork.hook --host claude"}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "python -m deepwork.hook --host claude"}]}
+    ]
+  }
+}

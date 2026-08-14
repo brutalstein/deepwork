@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/verification.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["checks", "known_regressions"],
+      "properties": {
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "status"],
+            "properties": {
+              "name": {"type": "string", "minLength": 1},
+              "status": {"enum": ["passed", "failed", "not_run", "not_applicable"]},
+              "required": {"type": "boolean"}
+            }
+          }
+        },
+        "known_regressions": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "hook_event_name": "PreToolUse",
+  "session_id": "claude-session",
+  "cwd": ".",
+  "tool_name": "Edit",
+  "tool_use_id": "toolu_1",
+  "tool_input": {"file_path": "src/api.py", "old_string": "a", "new_string": "b"},
+  "permission_mode": "default"
+}

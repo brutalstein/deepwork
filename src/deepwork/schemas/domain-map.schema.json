@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/domain-map.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["domains"],
+      "properties": {
+        "domains": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "scope", "rationale"],
+            "properties": {
+              "name": {"type": "string", "minLength": 1},
+              "scope": {"enum": ["required_now", "required_architecture", "recommended_later", "not_relevant"]},
+              "rationale": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

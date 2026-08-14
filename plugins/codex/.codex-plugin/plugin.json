@@ -1,0 +1,27 @@
+{
+  "name": "deepwork",
+  "version": "1.0.0",
+  "description": "Adaptive research-first engineering gates for Codex.",
+  "author": {
+    "name": "DeepWork maintainers",
+    "url": "https://github.com/brutalstein"
+  },
+  "homepage": "https://github.com/brutalstein/deepwork#readme",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/brutalstein/deepwork",
+  "keywords": ["ai-agents", "codex", "research", "software-quality"],
+  "interface": {
+    "displayName": "DeepWork",
+    "shortDescription": "Research-first engineering gates",
+    "longDescription": "Scale engineering research to the task, block premature edits, and require explicit verification before completion.",
+    "developerName": "DeepWork maintainers",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive"],
+    "websiteURL": "https://github.com/brutalstein/deepwork",
+    "defaultPrompt": [
+      "Build this with proportional research and verification.",
+      "Explain the current DeepWork gate and missing evidence."
+    ],
+    "brandColor": "#8B5CF6"
+  }
+}

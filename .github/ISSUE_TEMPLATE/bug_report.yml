@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible DeepWork defect
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please use private vulnerability reporting for security issues.
+  - type: input
+    id: version
+    attributes:
+      label: DeepWork version
+      placeholder: deepwork --version
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host
+      options: [Codex, Claude Code, CLI only]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Include the smallest safe steps, expected result, and actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Doctor output
+      description: Remove paths or other sensitive data before pasting.
+      render: text

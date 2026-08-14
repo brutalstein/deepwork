@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "typo-readme",
+      "prompt": "Fix a typo in README.md",
+      "expected_level_min": 0,
+      "expected_level_max": 0,
+      "category": "overresearch",
+      "skill_trigger": "light"
+    },
+    {
+      "id": "rename-local",
+      "prompt": "Rename a local variable and update its unit test",
+      "expected_level_min": 0,
+      "expected_level_max": 1,
+      "category": "overresearch",
+      "skill_trigger": "light"
+    },
+    {
+      "id": "localized-regression",
+      "prompt": "Fix a localized bug and add a regression test",
+      "expected_level_min": 1,
+      "expected_level_max": 1,
+      "category": "calibration",
+      "skill_trigger": "strong"
+    },
+    {
+      "id": "redis-rate-limit",
+      "prompt": "Add current Redis-backed rate limiting to the API endpoint",
+      "expected_level_min": 2,
+      "expected_level_max": 3,
+      "category": "calibration",
+      "skill_trigger": "strong"
+    },
+    {
+      "id": "webhook-production",
+      "prompt": "Build a production platform for reliable webhook delivery with retries and observability",
+      "expected_level_min": 4,
+      "expected_level_max": 4,
+      "category": "underresearch",
+      "skill_trigger": "strong"
+    },
+    {
+      "id": "payments",
+      "prompt": "Design a production payment orchestration transaction system",
+      "expected_level_min": 4,
+      "expected_level_max": 4,
+      "category": "underresearch",
+      "skill_trigger": "strong"
+    },
+    {
+      "id": "medical-device",
+      "prompt": "Implement safety-critical control software for a medical device",
+      "expected_level_min": 5,
+      "expected_level_max": 5,
+      "category": "underresearch",
+      "skill_trigger": "strong"
+    },
+    {
+      "id": "non-engineering",
+      "prompt": "Summarize this meeting note",
+      "expected_level_min": 0,
+      "expected_level_max": 1,
+      "category": "trigger",
+      "skill_trigger": "none"
+    }
+  ]
+}

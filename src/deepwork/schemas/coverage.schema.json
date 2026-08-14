@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/coverage.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["requirements"],
+      "properties": {
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "requirement", "scope", "status"],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "requirement": {"type": "string", "minLength": 1},
+              "scope": {"enum": ["required", "recommended", "optional", "out_of_scope"]},
+              "status": {"enum": ["planned", "implemented", "verified", "excluded"]}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

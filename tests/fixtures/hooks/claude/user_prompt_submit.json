@@ -1,0 +1,7 @@
+{
+  "hook_event_name": "UserPromptSubmit",
+  "session_id": "claude-session",
+  "cwd": ".",
+  "prompt": "Add a current API integration",
+  "permission_mode": "default"
+}

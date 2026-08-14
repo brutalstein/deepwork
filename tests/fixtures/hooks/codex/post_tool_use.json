@@ -1,0 +1,9 @@
+{
+  "hook_event_name": "PostToolUse",
+  "session_id": "codex-session",
+  "cwd": ".",
+  "tool_name": "Read",
+  "tool_use_id": "call-2",
+  "tool_input": {"file_path": "src/api.py"},
+  "tool_response": {"content": "..."}
+}

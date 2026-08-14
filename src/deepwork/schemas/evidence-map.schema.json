@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/evidence-map.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["claims"],
+      "properties": {
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["claim", "importance", "evidence", "implication"],
+            "properties": {
+              "claim": {"type": "string", "minLength": 1},
+              "importance": {"enum": ["critical", "important", "context"]},
+              "evidence": {"type": "array", "items": {"type": "object"}},
+              "implication": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

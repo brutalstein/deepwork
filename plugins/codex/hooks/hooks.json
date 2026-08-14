@@ -1,0 +1,59 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -m deepwork.hook --host codex",
+            "commandWindows": "py -m deepwork.hook --host codex"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -m deepwork.hook --host codex",
+            "commandWindows": "py -m deepwork.hook --host codex"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -m deepwork.hook --host codex",
+            "commandWindows": "py -m deepwork.hook --host codex"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -m deepwork.hook --host codex",
+            "commandWindows": "py -m deepwork.hook --host codex"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -m deepwork.hook --host codex",
+            "commandWindows": "py -m deepwork.hook --host codex"
+          }
+        ]
+      }
+    ]
+  }
+}

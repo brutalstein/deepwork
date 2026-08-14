@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/research-manifest.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["sources", "stopping_condition"],
+      "properties": {
+        "sources": {"type": "array", "items": {"type": "object"}},
+        "stopping_condition": {
+          "type": "object",
+          "required": ["critical_gaps_resolved", "required_domains_supported", "remaining_uncertainty_material"],
+          "properties": {
+            "critical_gaps_resolved": {"const": true},
+            "required_domains_supported": {"const": true},
+            "remaining_uncertainty_material": {"const": false}
+          }
+        },
+        "budget_exhausted": {"type": "boolean"},
+        "unresolved_critical_gaps": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  ]
+}

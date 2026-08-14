@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/task.schema.json",
+  "type": "object",
+  "required": ["schema_version", "task_id", "phase", "completed_phases", "revision", "updated_at"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string"},
+    "phase": {"enum": ["UNCLASSIFIED", "TRIAGED", "REPO_UNDERSTOOD", "DOMAINS_MAPPED", "GAPS_IDENTIFIED", "RESEARCHED", "DESIGNED", "IMPLEMENTING", "VERIFYING", "COMPLETE"]},
+    "completed_phases": {"type": "array", "items": {"type": "string"}},
+    "revision": {"type": "integer", "minimum": 0},
+    "session_id": {"type": ["string", "null"]},
+    "stop_fingerprints": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "updated_at": {"type": "string"}
+  },
+  "additionalProperties": true
+}

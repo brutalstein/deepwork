@@ -1,0 +1,8 @@
+{
+  "name": "deepwork",
+  "version": "1.0.0",
+  "description": "Adaptive research-first engineering gates for Claude Code.",
+  "author": {"name": "DeepWork maintainers"},
+  "repository": "https://github.com/brutalstein/deepwork",
+  "license": "Apache-2.0"
+}

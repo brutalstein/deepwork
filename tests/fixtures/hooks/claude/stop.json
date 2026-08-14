@@ -1,0 +1,8 @@
+{
+  "hook_event_name": "Stop",
+  "session_id": "claude-session",
+  "cwd": ".",
+  "stop_hook_active": false,
+  "last_assistant_message": "Implementation is complete.",
+  "transcript_path": "transcript.jsonl"
+}

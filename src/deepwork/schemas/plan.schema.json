@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/plan.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["design_summary", "interfaces", "tests", "failure_modes"],
+      "properties": {
+        "design_summary": {"type": "string", "minLength": 1},
+        "interfaces": {"type": "array"},
+        "tests": {"type": "array"},
+        "failure_modes": {"type": "array"}
+      }
+    }
+  ]
+}

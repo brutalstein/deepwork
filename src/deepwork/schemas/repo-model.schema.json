@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/repo-model.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["purpose", "languages", "build_system", "test_system", "affected_areas"],
+      "properties": {
+        "purpose": {"$ref": "common.schema.json#/$defs/nonEmptyString"},
+        "languages": {"$ref": "common.schema.json#/$defs/nonEmptyStringArray"},
+        "build_system": {"$ref": "common.schema.json#/$defs/nonEmptyString"},
+        "test_system": {"$ref": "common.schema.json#/$defs/nonEmptyString"},
+        "affected_areas": {"$ref": "common.schema.json#/$defs/nonEmptyStringArray"}
+      }
+    }
+  ]
+}

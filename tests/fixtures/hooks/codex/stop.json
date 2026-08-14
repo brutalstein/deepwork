@@ -1,0 +1,7 @@
+{
+  "hook_event_name": "Stop",
+  "session_id": "codex-session",
+  "cwd": ".",
+  "stop_hook_active": false,
+  "last_assistant_message": "Implementation is complete."
+}

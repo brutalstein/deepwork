@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/knowledge-gaps.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["gaps"],
+      "properties": {
+        "gaps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "question", "critical", "status"],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "question": {"type": "string", "minLength": 1},
+              "critical": {"type": "boolean"},
+              "status": {"enum": ["known", "open", "resolved", "irrelevant"]}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

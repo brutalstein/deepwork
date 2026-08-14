@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepwork.dev/schemas/risk-analysis.schema.json",
+  "allOf": [
+    {"$ref": "common.schema.json#/$defs/taskArtifact"},
+    {
+      "required": ["risks"],
+      "properties": {
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["risk", "severity", "mitigation", "verification"],
+            "properties": {
+              "risk": {"type": "string", "minLength": 1},
+              "severity": {"enum": ["low", "medium", "high", "critical"]},
+              "mitigation": {"type": "string", "minLength": 1},
+              "verification": {"enum": ["not_run", "passed", "failed"]}
+            }
+          }
+        }
+      }
+    }
+  ]
+}
