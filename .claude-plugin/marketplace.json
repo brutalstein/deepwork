@@ -1,0 +1,24 @@
+{
+  "name": "deepwork",
+  "owner": {
+    "name": "DeepWork maintainers",
+    "url": "https://github.com/brutalstein"
+  },
+  "metadata": {
+    "description": "DeepWork marketplace: research-first engineering gates for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "deepwork",
+      "source": "./plugins/claude",
+      "description": "Adaptive research-first engineering gates for Claude Code.",
+      "version": "1.0.0",
+      "author": {"name": "DeepWork maintainers"},
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/brutalstein/deepwork#readme",
+      "repository": "https://github.com/brutalstein/deepwork",
+      "keywords": ["ai-agents", "claude-code", "research", "software-quality"]
+    }
+  ]
+}
